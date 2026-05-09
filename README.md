@@ -1,31 +1,18 @@
 # 👋 Привет, я Valid
 
-💻 Backend / Python Developer  
-🚀 Изучаю AI, FastAPI, Telegram Bots  
+💻 Frontend Developer  
+🚀 Изучаю все новое  
 🌍 Tajikistan
 
 ---
 
 ## 🛠️ Tech Stack
 
-- Python
-- FastAPI
-- PostgreSQL
-- Docker
-- Git
-- Linux
-
----
-
-## 📊 GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=valid-08&show_icons=true&theme=tokyonight)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=valid-08&layout=compact&theme=tokyonight)
-
----
+- JS/TS
+- React
+- NextJS
 
 ## 📫 Contact
 
-- Telegram: @yourusername
-- Email: yourmail@gmail.com
+- Telegram: @ch3mp
+- Email: wqodiri@gmail.com
